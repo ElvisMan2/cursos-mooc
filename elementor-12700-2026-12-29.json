@@ -1,0 +1,3290 @@
+{
+  "content": [
+    {
+      "id": "2cdfdcba",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "32"
+        },
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200,
+          "sizes": []
+        },
+        "flex_justify_content": "space-around",
+        "css_classes": "cursos-virtuales",
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "50",
+          "left": "0",
+          "isLinked": false
+        },
+        "width": {
+          "unit": "%",
+          "size": 98.183
+        },
+        "_flex_size": "none",
+        "_element_width": "initial"
+      },
+      "elements": [
+        {
+          "id": "5174f74e",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "6df12fab",
+              "settings": {
+                "image": {
+                  "url": "https://www.patenta.pe/wp-content/uploads/2026/03/curso-suiza.png",
+                  "id": 9024,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "custom",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "image_custom_dimension": {
+                  "width": "330",
+                  "height": "220"
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "6d9fc585",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5c51ebb2",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "2db939bf",
+                  "settings": {
+                    "image": {
+                      "url": "https://www.patenta.pe/wp-content/uploads/2026/03/logo-Suiza.png",
+                      "id": 9015,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "456bbf5d",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "2e7c476d",
+                  "settings": {
+                    "title": "Patentes",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "14447e18",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "1842c2b4",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso busca familiarizar al participante con la importancia que poseen las patentes hoy en día para las actividades de invención e innovación, haciendo énfasis en el procedimiento de registro de invenciones, así como en el modo en que éstas pueden ser aprovechadas por las instituciones de investigación y empresas para maximizar su valor organizacional.</p><p> </p><p> </p><p> </p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "2ec16b31",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Patentes_enero%202026F.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "49b81cc2",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=876",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "290956e0",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "60a13f64",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-cayetano.png",
+                  "id": 3315,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "3a7b4cfa",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "64b6bb38",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "32428640",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-cayetano.png",
+                      "id": 3322,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "42c21780",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "6d14ddf5",
+                  "settings": {
+                    "title": "Diseños industriales",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "40daed45",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "651b0bf",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso busca abordar, de manera sencilla, introductoria y general, los temas más relevantes concernientes al registro y protección del aspecto estético o de la apariencia de los diferentes productos desarrollados por diseñadores o innovadores, sean estos físicos o virtuales, como estrategia para el aumento de su atractivo visual o comercial en los mercados.</p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "22",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "498071e8",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Disenos%20Industriales_2026F.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "796e755a",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=877",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "7e9f559d",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "4d5acaaa",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "24a717fe",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "48fadac7",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "591450f5",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "78f56310",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "17185401",
+                  "settings": {
+                    "title": "Protección de variedades vegetales",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "44bf6719",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "5486021",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso tiene por finalidad desarrollar los aspectos formales y administrativos relacionados con la protección de las variedades vegetales, los requisitos de carácter técnico, así como los procedimientos y mecanismos utilizados en su evaluación, aspectos que deben ser conocidos por aquellos involucrados en actividades de mejoramiento genético de cultivos.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "77740432",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Busqueda%20y%20aprovechamiento%20de%20la%20informacion_2026F.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "3fc76495",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=878",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "7c8fb1fb",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "7d5e5713",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "73db820",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "10110581",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "10b6e55",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "7990fcfd",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "44e10977",
+                  "settings": {
+                    "title": "Propiedad intelectual para emprendedores y gestores de PYME",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "4aeae1fb",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "483742d3",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso busca familiarizar al participante con los activos intangibles (de propiedad intelectual) que podría generar y/o proteger el negocio que está emprendiendo o la micro o pequeña empresa que se encuentra bajo su mando, así como la manera más apropiada para gestionarlos, con miras a maximizar su aporte en las operaciones y el desarrollo empresarial.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "2ee95377",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Proteccion%20de%20Variedades%20Vegetales_2026F.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "7a137c94",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=879",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "484e616a",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "721888e0",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "49847d25",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "4094ae2f",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "747cb7ce",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "5d5d2453",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5f4582f4",
+                  "settings": {
+                    "title": "Búsqueda y aprovechamiento de la información de patentes",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "3782ea24",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "5b1d34d4",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso enseña los alcances, contenido, modos y estrategias de acceso, así como las posibilidades de empleo de los documentos de patentes disponibles en bases de datos de libre uso, resaltándolos como una de las fuentes de información especializada y técnica de mayor valor para la conducción de actividades de investigación o desarrollo empresarial.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "ad8c630",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Redaccion%20de%20documentos%20tecnicos%20de%20patentes_2026F.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "37cdfb3e",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=880",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "ce0de8a",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "4a3c336b",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "27a013c1",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5a32b223",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "19fcb60c",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "352d6b38",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "61f59fbf",
+                  "settings": {
+                    "title": "Redacción de documentos técnicos de patentes",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "65be5b6b",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "6487c4fb",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso brinda las bases necesarias para una adecuada redacción de los documentos técnicos de patentes, con la finalidad de que estos cumplan con los requisitos para obtener un registro, proporcionen la protección que satisfaga las expectativas del solicitante y ofrezcan una divulgación idónea de la tecnología contenida en la invención.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "348b1712",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Gestion%20de%20propiedad%20industrial%20para%20universidades_2026F.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "1dac8ced",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=881",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "2e27bc3d",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "facec81",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "156b07a1",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "35eece5a",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "6660a940",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "c7a5a64",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "37a3d51a",
+                  "settings": {
+                    "title": "Gestión de propiedad intelectual en universidades",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "726159ec",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "75f53bcf",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso busca guiar a representantes de las oficinas de propiedad intelectual, transferencia tecnológica, innovación o similares, de centros académicos y de investigación, en la adquisición de competencias necesarias que les permita llevar a cabo una adecuada auditoría y gestión integral de la propiedad intelectual al interior de sus organizaciones.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "72a7e359",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://escuela.indecopi.gob.pe/images/2027/Programas_2027/01/Cursos/Silabo%20Propiedad%20Intelectual%20para%20emprendedores%202026.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "3c0dd881",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "http://escuelavirtual.indecopi.gob.pe/course/view.php?id=882",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "58cd67ba",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "3411a62c",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "2f290a79",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5e7c475a",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "742a7cd2",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "6a2ecda2",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "dc1e9b8",
+                  "settings": {
+                    "title": "Patentes para procesos de investigación, invención e innovación tecnológica",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "3c5d651c",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "8746aa2",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso busca abordar, de forma introductoria, los aspectos generales más importantes relativos al sistema de patentes, los cuales pueden ser aplicados de forma práctica en el desarrollo, optimización y protección de proyectos de investigación, invención e innovación. Dirigido a estudiantes, emprendedores, inventores e instituciones públicas o privadas.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "688161aa",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://www.patenta.pe/wp-content/uploads/2025/06/Curso-PI-con-CONCYTEC.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "2419f9e4",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "https://capacitate.concytec.gob.pe/courses/propiedad-intelectual/",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "7875dcae",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "px",
+              "size": 330
+            },
+            "flex_gap": {
+              "column": "0",
+              "row": "0",
+              "isLinked": false,
+              "unit": "px",
+              "size": 0
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "curso-virtual",
+            "custom_css": ".curso-virtual h2{\n    font-size: 16px;\n}\n\n.curso-virtual {\n    overflow: hidden;\n    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);\n    cursor: default;\n    transition: all 400ms ease; /* Corregido */\n}\n\n\n.curso-virtual:hover{box-shadow: 5px 5px 20px rgba(0,0,0,0.4); transform: translateY(-2%);",
+            "border_radius": {
+              "unit": "px",
+              "top": "10",
+              "right": "10",
+              "bottom": "10",
+              "left": "10",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "45bfc1e3",
+              "settings": {
+                "image": {
+                  "url": "http://www.patenta.pe/wp-content/uploads/2025/02/curso-concytec.png",
+                  "id": 3326,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "_padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "image",
+              "elType": "widget"
+            },
+            {
+              "id": "52eb4ff3",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "10",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "13438424",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-indecopi.png",
+                      "id": 3321,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "71ac8240",
+                  "settings": {
+                    "image": {
+                      "url": "http://www.patenta.pe/wp-content/uploads/2025/02/logo-concytec.png",
+                      "id": 3327,
+                      "size": "",
+                      "alt": "",
+                      "source": "library"
+                    },
+                    "image_size": "full"
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "58e42bf3",
+              "settings": {
+                "content_width": "full",
+                "min_height": {
+                  "unit": "px",
+                  "size": 56,
+                  "sizes": []
+                },
+                "flex_justify_content": "center",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "2aaedd0c",
+                  "settings": {
+                    "title": "Propiedad intelectual",
+                    "align": "justify",
+                    "title_color": "#BB1350",
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_border_border": "none",
+                    "_border_width": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "3",
+                      "isLinked": false
+                    },
+                    "_border_color": "#F49B21",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "63462b3c",
+              "settings": {
+                "content_width": "full",
+                "flex_gap": {
+                  "column": "0",
+                  "row": "20",
+                  "isLinked": false,
+                  "unit": "px",
+                  "size": 0
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "curso-virtual-contenido",
+                "custom_css": ".curso-virtual-contenido{\n    font-size: 14px;\n}",
+                "flex_direction": "column"
+              },
+              "elements": [
+                {
+                  "id": "1b21907e",
+                  "settings": {
+                    "editor": "<p style=\"text-align: justify;\">El presente curso enseña los principales conceptos, alcances e implicancias vinculados con las distintas herramientas de protección comprendidas por el sistema de propiedad intelectual en el Perú, con la finalidad de asociarlos y aplicarlos a los procesos de investigación, desarrollo e innovación (I+D+i). Profundiza en los elementos más importantes dentro del ámbito de las patentes.</p><p style=\"text-align: justify;\"><br></p>",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "-7",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "1ed67112",
+                  "settings": {
+                    "editor": "<p><b><a style=\"color: #bb1350;\" href=\"https://www.patenta.pe/wp-content/uploads/2025/06/Curso-PI-con-CONCYTEC.pdf\" target=\"_blank\" rel=\"noopener\"><u>Ver Programa</u></a></b></p>",
+                    "align": "center",
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "369c8784",
+                  "settings": {
+                    "text": "Empieza ahora",
+                    "align": "center",
+                    "background_color": "#BB1350",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "5",
+                      "right": "5",
+                      "bottom": "5",
+                      "left": "5",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "7",
+                      "right": "10",
+                      "bottom": "7",
+                      "left": "10",
+                      "isLinked": false
+                    },
+                    "_margin": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "_padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "link": {
+                      "url": "https://capacitate.concytec.gob.pe/courses/propiedad-intelectual/",
+                      "is_external": "on",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        }
+      ],
+      "isInner": false,
+      "elType": "container"
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "grid de cursos",
+  "type": "container"
+}
